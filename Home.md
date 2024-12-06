@@ -1,6 +1,6 @@
 # Welcome to the Serum Wiki!
 
-Serum is an open-source, cross-platform pinball colorization format. The Windows version also provides an editor, which consists out of: 
+Serum is an open-source, cross-platform pinball colorization format. Only on Windows there is an editor consists out of: 
 - [ColorizingDMD](https://github.com/SerumColor/ColorizingDMD) -> used to colorize frames 
 - [SortingCDump](https://github.com/SerumColor/SortingCDump) -> used to organize frames
 
