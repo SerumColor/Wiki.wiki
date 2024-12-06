@@ -1,4 +1,4 @@
-### Serum Wiki
+# Serum Wiki
 Getting Started
 ---
 * [An overview of the tools](CDMD-tools)
