@@ -5,7 +5,7 @@ Getting started
 ---
 * [Introduction](Getting-started)
 * [The install](Getting-started)
-  * [ColorizingDMD](Getting-started/#TheInstall)
+  * [ColorizingDMD](Getting-started/#The-Install)
   * [SortingCDump](Getting-started)
 * [Dumping ROM frames](Getting-started)
 
