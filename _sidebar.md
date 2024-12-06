@@ -6,11 +6,14 @@ Getting Started
   * [SortingCDump](install)
 
 * [Dumping ROM frames](dumps)
-  * test
+
+
 
 ColorizingDMD editor
 ---
 * [An overview of the tools](CDMD-tools)
+  * [
+  * [
   * [
 
 SortingCDump editor
