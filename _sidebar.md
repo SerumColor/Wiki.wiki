@@ -1,9 +1,11 @@
 ## Serum Wiki
 Getting Started
 ---
-* [Installing the editor](install)
+* [Installing the editors](install)
   * [ColorizingDMD](install)
   * [SortingCDump](install)
+
+* [Creating ROM dumps]
 
 ColorizingDMD editor
 ---
