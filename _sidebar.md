@@ -3,7 +3,7 @@
 
 Getting started
 ---
-* [Installing the editor](Install-Editor/#ooga)
+* [The install](Install-Editor/#ooga)
   * [ColorizingDMD](Install-Editor)
   * [SortingCDump](Install-Editor)
 * [Dumping ROM frames](dumps)
