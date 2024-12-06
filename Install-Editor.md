@@ -7,4 +7,7 @@ To begin colorizing a ROM, you'll need two tools: `ColorizingDMD` and `SortingCD
 Each tool serves a distinct purpose: `ColorizingDMD` focuses on the creative aspect, while `SortingCDump` helps maintain structure and organization.
 
 # The install
+> [!IMPORTANT]  
+> ZeDMD will store the WiFi credentials internally! So ensure to erase them using one of the processes described
+> above before giving your ZeDMD to someone else!
 ## ColorizingDMD
