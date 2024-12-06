@@ -7,8 +7,6 @@ To begin colorizing a ROM you will need two tools: `ColorizingDMD` and `SortingC
 
 Each tool serves a distinct purpose: `ColorizingDMD` focuses on the creative aspect, while `SortingCDump` helps maintain structure and organization.
 
-Then, you will also need to dump each individual frame to be able to colorize them! Yes, this is a common misconception when people start looking into colorizing. You need to dump all of the frames yourself by playing the game. There is no way to immediately import every single frame and start colorizing. 
-
 Next, you'll need to dump **each individual frame** in order to colorize them. This is a common misconception among beginners: you cannot simply import all the frames at once and start colorizing. Instead, you must dump each frame manually by playing the game.
 
 # The install
