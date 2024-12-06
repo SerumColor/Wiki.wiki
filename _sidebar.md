@@ -5,11 +5,6 @@ Getting Started
   * [ColorizingDMD](install)
   * [SortingCDump](install)
 
-* [An overview of the tools](CDMD-tools)
-  * [
-  * [ColorizingDMD](install)
-  * [SortingCDump](install)
-
 * [Dumping ROM frames](dumps)
 
 ColorizingDMD editor
