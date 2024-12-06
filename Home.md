@@ -1,9 +1,10 @@
 # Welcome to the Serum Wiki!
 
 Serum is an open-source, cross-platform pinball colorization format. 
-To start creating colorizations, you need to following applications:
+To start colorizing you need to following applications:
 - [ColorizingDMD](https://github.com/SerumColor/ColorizingDMD) -> used to colorize frames 
 - [SortingCDump](https://github.com/SerumColor/SortingCDump) -> used to organize frames
+- A complete Visual Pinball installation 
 
 The Wiki primarily focuses on the Serum colorizing editor, developed by David "Zedrummer" Lafarge. After learning that his ZeDMD project would not receive PAC support, David created the open-source format and editor, which ultimately led to the creation of Serum.
 
