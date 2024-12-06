@@ -1,4 +1,4 @@
-# Serum Wiki
+## Serum Wiki
 Getting Started
 ---
 * [Installing the editor](install)
