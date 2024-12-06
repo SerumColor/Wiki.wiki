@@ -8,6 +8,7 @@ Getting started
   * [SortingCDump](Install-Editor)
   * [
 
+* [Dumping ROM frames](dumps)
 Getting started
 ---
 * [Installing the editor](Install-Editor)
