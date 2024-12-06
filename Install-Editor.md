@@ -15,4 +15,4 @@ Each tool serves a distinct purpose: `ColorizingDMD` focuses on the creative asp
 
 ## ColorizingDMD
 Head over to the [ColorizingDMD release section](https://github.com/SerumColor/ColorizingDMD/releases) and click on `ColorizingDMD.zip`
-![image](https://github.com/user-attachments/assets/63123cff-8f57-4d80-8957-1a9ae5c4ed9b)
+![image](https://github.com/user-attachments/assets/f8793594-d509-48c0-a86a-ab1421d9b5e7)
