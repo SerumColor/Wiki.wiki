@@ -24,7 +24,7 @@ ColorizingDMD
     * [](ColorizingDMD)
     * [](ColorizingDMD)
     * [](ColorizingDMD)
-    * [] (ColorizingDMD)
+    * [](ColorizingDMD)
 * [Sprite editor]
   * []
 * [Image/video editor]
