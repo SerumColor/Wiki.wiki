@@ -3,7 +3,7 @@
 
 Getting started
 ---
-* [Introduction](Install-Editor/#Introduction)
+* [Introduction](Install-Editor)
 * [The install](Install-Editor/#ooga)
   * [ColorizingDMD](Install-Editor)
   * [SortingCDump](Install-Editor)
