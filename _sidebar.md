@@ -5,7 +5,8 @@ Getting Started
   * [ColorizingDMD](install)
   * [SortingCDump](install)
 
-* [Installing the editor](install)
+* [An overview of the tools](CDMD-tools)
+  * [
   * [ColorizingDMD](install)
   * [SortingCDump](install)
 
