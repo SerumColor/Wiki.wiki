@@ -11,20 +11,20 @@ Getting started
 
 ColorizingDMD
 ---
-* [Introduction](Introduction-CDMD)
-* [Main editor]
-  * [Colorization mode]
-    * []
-    * []
-    * []
-    * []
-    * []
-  * [Comparison mode]
-    * []
-    * []
-    * []
-    * []
-    * [] 
+* [Introduction](ColorizingDMD)
+* [Main editor](ColorizingDMD)
+  * [Colorization mode](ColorizingDMD)
+    * [](ColorizingDMD)
+    * [](ColorizingDMD)
+    * [](ColorizingDMD)
+    * [](ColorizingDMD)
+    * [](ColorizingDMD)
+  * [Comparison mode](ColorizingDMD)
+    * [](ColorizingDMD)
+    * [](ColorizingDMD)
+    * [](ColorizingDMD)
+    * [](ColorizingDMD)
+    * [] (ColorizingDMD)
 * [Sprite editor]
   * []
 * [Image/video editor]
