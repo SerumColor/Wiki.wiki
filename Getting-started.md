@@ -22,6 +22,6 @@ Each tool serves a distinct purpose: `ColorizingDMD` focuses on the creative asp
 ![image](https://github.com/user-attachments/assets/f0c6a21b-c938-4d68-b8e3-6979a494bffe)
 
 >5. Extract the ZIP file.
->*You are now done installing `ColorizingDMD`*
+*You are now done installing `ColorizingDMD`*
 
 
