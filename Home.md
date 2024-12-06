@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/c173b636-5fd5-4cab-aaf3-30352b376920)
+![image](https://github.com/user-attachments/assets/fb991648-eee8-4a1d-bbc4-07abb8389fe7)
 # Welcome to the Serum Wiki!
 
 Serum is an open-source, cross-platform pinball colorization format. 
