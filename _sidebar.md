@@ -5,7 +5,7 @@ Getting Started
   * [ColorizingDMD](install)
   * [SortingCDump](install)
 
-* [Creating ROM dumps]
+* [Creating ROM dumps](dumps)
 
 ColorizingDMD editor
 ---
