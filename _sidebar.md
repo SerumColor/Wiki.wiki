@@ -4,8 +4,8 @@
 Getting started
 ---
 * [Installing the editor](Install-Editor)
-  * [
-  * [
+  * [ColorizingDMD](Install-Editor)
+  * [SortingCDump](Install-Editor)
   * [
 
 Getting started
