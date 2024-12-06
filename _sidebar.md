@@ -1,7 +1,7 @@
 ## Serum Wiki
 Getting Started
 ---
-* [Installing the editors](install)
+* [Installing the editor](install)
   * [ColorizingDMD](install)
   * [SortingCDump](install)
 
