@@ -1,16 +1,9 @@
 ## Serum Wiki
 Getting started
 ---
-* [An overview of the tools](CDMD-tools)
-* [An overview of the tools](CDMD-tools)
-  * [
-  * [
-  * [
-
-* [Installing the editor](install)
-  * [ColorizingDMD](install)
-  * [SortingCDump](install)
-  * [
+* [Installing the editor](Install-Editor)
+  * [ColorizingDMD](Install-Editor)
+  * [SortingCDump](Install-Editor)
 
 * [Dumping ROM frames](dumps)
 
