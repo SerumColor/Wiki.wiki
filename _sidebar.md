@@ -3,11 +3,11 @@
 
 Getting started
 ---
-* [Introduction](Install-Editor)
-* [The install](Install-Editor/#ooga)
-  * [ColorizingDMD](Install-Editor)
-  * [SortingCDump](Install-Editor)
-* [Dumping ROM frames](dumps)
+* [Introduction](Getting-started)
+* [The install](Getting-started/#ooga)
+  * [ColorizingDMD](Getting-started)
+  * [SortingCDump](Getting-started)
+* [Dumping ROM frames](Getting-started)
 
 ColorizingDMD
 ---
