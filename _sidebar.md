@@ -12,10 +12,19 @@ Getting started
 ColorizingDMD editor
 ---
 * [Introduction](Introduction-CDMD)
-* [An overview of the tools](CDMD-tools)
   * [Main editor]
     * [Colorization mode]
-      * [ 
+      * []
+      * []
+      * []
+      * []
+      * []
+    * [Comparison mode]
+      * []
+      * []
+      * []
+      * []
+      * [] 
   * [Sprite editor]
     * [
   * [Image editor]
