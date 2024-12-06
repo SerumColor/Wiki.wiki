@@ -9,7 +9,7 @@ Getting started
   * [
 * [Dumping ROM frames](dumps)
 
-ColorizingDMD editor
+ColorizingDMD
 ---
 * [Introduction](Introduction-CDMD)
 * [Main editor]
@@ -32,7 +32,7 @@ ColorizingDMD editor
 * [Background editor]
   * [ 
 
-SortingCDump editor
+SortingCDump
 ---
 * [Introduction](Introduction-SCD)
   * []
