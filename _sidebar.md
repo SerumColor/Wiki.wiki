@@ -4,7 +4,6 @@
 Getting started
 ---
 * [Installing the editor](Install-Editor)
-* [An overview of the tools](CDMD-tools)
   * [
   * [
   * [
