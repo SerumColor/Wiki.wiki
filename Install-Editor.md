@@ -9,6 +9,7 @@ Each tool serves a distinct purpose: `ColorizingDMD` focuses on the creative asp
 
 # The install
 > [!IMPORTANT]  
->The ColorizingDMD editor and SortingCDump tool are only compatible with Windows and must be installed on this operating system.
->Ensure that the ColorizingDMD editor and SortingCDump tool are installed in separate folders, as installing them in the same folder can cause >conflicts and lead to errors.
+>The `ColorizingDMD` editor and `SortingCDump` tool are only compatible with Windows and must be installed on this operating system.
+>Ensure that the `ColorizingDMD` editor and `SortingCDump` tool are installed in separate folders too, as installing them in the same folder can cause 
+>conflicts and lead to errors.
 ## ColorizingDMD
