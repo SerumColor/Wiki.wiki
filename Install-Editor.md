@@ -1,4 +1,4 @@
-# The install
+# Introduction
 To begin colorizing a ROM, you'll need two tools: `ColorizingDMD` and `SortingCDump`.
 
 * **ColorizingDMD** is the main editor used for colorizing, editing frames, and generating the final colorization file (.cRZ).
@@ -6,4 +6,5 @@ To begin colorizing a ROM, you'll need two tools: `ColorizingDMD` and `SortingCD
 
 Each tool serves a distinct purpose: `ColorizingDMD` focuses on the creative aspect, while `SortingCDump` helps maintain structure and organization.
 
+# The install
 ## ColorizingDMD
