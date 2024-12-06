@@ -13,9 +13,14 @@ ColorizingDMD editor
 ---
 * [Introduction](Introduction-CDMD)
 * [An overview of the tools](CDMD-tools)
-  * [
-  * [
-  * [
+  * [Main editor]
+    * [Colorization mode]
+      * [ 
+  * [Sprite editor]
+    * [
+  * [Image editor]
+    * [
+  * [Background editor]
     * [ 
 
 SortingCDump editor
