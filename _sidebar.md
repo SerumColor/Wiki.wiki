@@ -1,5 +1,6 @@
 ## Serum Wiki
-* [Home page](Wiki)
+* [[Home page]](https://github.com/SerumColor/Wiki/wiki)
+
 Getting started
 ---
 * [Installing the editor](Install-Editor)
