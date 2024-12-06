@@ -25,11 +25,11 @@ ColorizingDMD
     * []
     * [] 
 * [Sprite editor]
-  * [
+  * []
 * [Image/video editor]
-  * [
+  * []
 * [Background editor]
-  * [ 
+  * []
 
 SortingCDump
 ---
