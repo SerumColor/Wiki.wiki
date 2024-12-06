@@ -1,6 +1,14 @@
 ## Serum Wiki
 * [[Home page]](https://github.com/SerumColor/Wiki/wiki)
 
+ColorizingDMD editor
+---
+* [Introduction]
+* [An overview of the tools](CDMD-tools)
+  * [
+  * [
+  * [
+
 Getting started
 ---
 * [Installing the editor](Install-Editor)
