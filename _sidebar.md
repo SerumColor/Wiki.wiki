@@ -25,16 +25,16 @@ ColorizingDMD
     * [](ColorizingDMD)
     * [](ColorizingDMD)
     * [](ColorizingDMD)
-* [Sprite editor]
-  * []
-* [Image/video editor]
-  * []
-* [Background editor]
-  * []
+* [Sprite editor](ColorizingDMD)
+  * [](ColorizingDMD)
+* [Image/video editor](ColorizingDMD)
+  * [](ColorizingDMD)
+* [Background editor](ColorizingDMD)
+  * [](ColorizingDMD)
 
 SortingCDump
 ---
-* [Introduction](Introduction-SCD)
-  * []
-  * []
-  * []
+* [Introduction](SortingCDump)
+  * [](SortingCDump)
+  * [](SortingCDump)
+  * [](SortingCDump)
