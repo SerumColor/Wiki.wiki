@@ -1,16 +1,16 @@
 # Installing the editors
-*adad
-*ad
-*ad
-*ad
-*ada
-*da
-*d
-*ad
-*a
-*d
-*ad
-*ad
+* adad
+* ad
+* ad
+* ad
+* a da
+* da
+* d 
+* ad
+* a
+* d
+* ad
+* ad
 
 a
 # Ooga
