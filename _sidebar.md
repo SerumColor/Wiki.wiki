@@ -2,6 +2,8 @@
 Getting Started
 ---
 * [Installing the editor](install)
+  * [ColorizingDMD](install)
+  * [SortingCDump](install)
 
 ColorizingDMD editor
 ---
