@@ -7,7 +7,6 @@ Getting started
   * [ColorizingDMD](Install-Editor)
   * [SortingCDump](Install-Editor)
   * [
-
 * [Dumping ROM frames](dumps)
 Getting started
 ---
