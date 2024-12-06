@@ -1,5 +1,5 @@
 ## Serum Wiki
-* [[Home page]](https://github.com/SerumColor/Wiki/wiki)
+* [Home page](https://github.com/SerumColor/Wiki/wiki)
 
 Getting started
 ---
