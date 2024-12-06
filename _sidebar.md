@@ -1,5 +1,5 @@
 ## Serum Wiki
-
+* [Home page](Wiki)
 Getting started
 ---
 * [Installing the editor](Install-Editor)
