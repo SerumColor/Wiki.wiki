@@ -2,7 +2,7 @@
 # Welcome to the Serum Wiki!
 
 Serum is an open-source, cross-platform pinball colorization format. 
-To start colorizing you need to install the following applications:
+To start colorizing you need to install the following software:
 - [ColorizingDMD](https://github.com/SerumColor/ColorizingDMD) -> used to colorize frames 
 - [SortingCDump](https://github.com/SerumColor/SortingCDump) -> used to organize frames
 - Complete [Visual Pinball](https://github.com/vpinball/vpinball) installation capable of running ROMs through [VPinMAME](https://github.com/vpinball/pinmame)
