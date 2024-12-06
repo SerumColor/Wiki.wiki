@@ -39,3 +39,5 @@ This is a common misconception among beginners: you cannot simply import all the
 >5. Extract the ZIP file.
 
 *You are now done installing `SortingCDump`*
+
+# Dumping ROM frames
