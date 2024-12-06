@@ -11,6 +11,7 @@ Getting Started
 
 ColorizingDMD editor
 ---
+* [Introduction]
 * [An overview of the tools](CDMD-tools)
   * [
   * [
@@ -18,4 +19,8 @@ ColorizingDMD editor
 
 SortingCDump editor
 ---
-* [An overview of the tools](SCD-tools)
+* [Introduction]
+* [An overview of the tools](CDMD-tools)
+  * [
+  * [
+  * [
