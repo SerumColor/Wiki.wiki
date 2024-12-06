@@ -14,13 +14,13 @@ Each tool serves a distinct purpose: `ColorizingDMD` focuses on the creative asp
 >conflicts and lead to errors.
 
 ## ColorizingDMD
-1. Head over to the [ColorizingDMD release section](https://github.com/SerumColor/ColorizingDMD/releases) and get the latest release of the editor by clicking on `ColorizingDMD.zip`
+>1. Head over to the [ColorizingDMD release section](https://github.com/SerumColor/ColorizingDMD/releases) and get the latest release of the editor by clicking on `ColorizingDMD.zip`
 
 ![image](https://github.com/user-attachments/assets/f3cd1164-1e57-4805-a5dc-f760dfb98cea)
 
-2. After installing, drag and drop the ZIP file onto your desktop. 
-3. Right-click the ZIP file and select `Properties`.
-3. Ensure you unblock before extracting. This step is crucial to prevent features from being blocked.
+>2. After installing, drag and drop the ZIP file onto your desktop. 
+>3. Right-click the ZIP file and select `Properties`.
+>3. Ensure you unblock before extracting. This step is crucial to prevent features from being blocked.
 
 ![image](https://github.com/user-attachments/assets/f0c6a21b-c938-4d68-b8e3-6979a494bffe)
 
