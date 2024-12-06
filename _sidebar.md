@@ -35,7 +35,6 @@ ColorizingDMD editor
 SortingCDump editor
 ---
 * [Introduction](Introduction-SCD)
-* [An overview of the tools](SCD-tools)
-  * [
-  * [
-  * [
+  * []
+  * []
+  * []
