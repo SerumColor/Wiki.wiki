@@ -5,6 +5,10 @@ Getting Started
   * [ColorizingDMD](install)
   * [SortingCDump](install)
 
+* [Installing the editor](install)
+  * [ColorizingDMD](install)
+  * [SortingCDump](install)
+
 * [Dumping ROM frames](dumps)
 
 ColorizingDMD editor
