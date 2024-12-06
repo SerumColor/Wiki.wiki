@@ -27,7 +27,7 @@ ColorizingDMD editor
       * [] 
   * [Sprite editor]
     * [
-  * [Image editor]
+  * [Image/video editor]
     * [
   * [Background editor]
     * [ 
