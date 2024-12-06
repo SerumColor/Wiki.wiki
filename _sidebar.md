@@ -12,25 +12,25 @@ Getting started
 ColorizingDMD editor
 ---
 * [Introduction](Introduction-CDMD)
-  * [Main editor]
-    * [Colorization mode]
-      * []
-      * []
-      * []
-      * []
-      * []
-    * [Comparison mode]
-      * []
-      * []
-      * []
-      * []
-      * [] 
-  * [Sprite editor]
-    * [
-  * [Image/video editor]
-    * [
-  * [Background editor]
-    * [ 
+* [Main editor]
+  * [Colorization mode]
+    * []
+    * []
+    * []
+    * []
+    * []
+  * [Comparison mode]
+    * []
+    * []
+    * []
+    * []
+    * [] 
+* [Sprite editor]
+  * [
+* [Image/video editor]
+  * [
+* [Background editor]
+  * [ 
 
 SortingCDump editor
 ---
