@@ -6,6 +6,7 @@ Getting Started
   * [SortingCDump](install)
 
 * [Dumping ROM frames](dumps)
+  * test
 
 ColorizingDMD editor
 ---
