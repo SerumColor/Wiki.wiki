@@ -1,3 +1,4 @@
+![image](https://github.com/user-attachments/assets/fb991648-eee8-4a1d-bbc4-07abb8389fe7)
 # Introduction
 To begin colorizing a ROM, you'll need two tools: `ColorizingDMD` and `SortingCDump`.
 
