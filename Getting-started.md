@@ -20,7 +20,7 @@ This is a common misconception among beginners: you cannot simply import all the
 >1. Head over to the [ColorizingDMD release section](https://github.com/SerumColor/ColorizingDMD/releases) and get the latest release by clicking on `ColorizingDMD.zip`
 >2. After installing, drag and drop the ZIP file onto your desktop. 
 >3. Right-click the ZIP file and select `Properties`.
->4. Ensure you unblock before extracting. This step is crucial to prevent features from being blocked.
+>4. Click on the unblock checkbox and then apply. This step is crucial to prevent features from being blocked.
 
 ![image](https://github.com/user-attachments/assets/f0c6a21b-c938-4d68-b8e3-6979a494bffe)
 
@@ -32,7 +32,7 @@ This is a common misconception among beginners: you cannot simply import all the
 >1. Head over to the [SortingCDump release section](https://github.com/SerumColor/SortingCDump/releases) and get the latest release by clicking on `SortingCDump.zip`
 >2. After installing, drag and drop the ZIP file onto your desktop. 
 >3. Right-click the ZIP file and select `Properties`.
->4. Ensure you unblock before extracting. This step is crucial to prevent features from being blocked.
+>4. Click on the unblock checkbox and then apply. This step is crucial to prevent features from being blocked.
 
 ![image](https://github.com/user-attachments/assets/f0c6a21b-c938-4d68-b8e3-6979a494bffe)
 
