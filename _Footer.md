@@ -1,0 +1,1 @@
+**Join the [Serum discord](https://discord.gg/stjrP4jjB9) if you haven't already!**
