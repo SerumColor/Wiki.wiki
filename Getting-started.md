@@ -13,7 +13,7 @@ This is a common misconception among beginners: you cannot simply import all the
 # Installing the software
 > [!IMPORTANT]  
 >`ColorizingDMD` and `SortingCDump` are only compatible with Windows and must be installed on this operating system.
->Also, Ensure that they are installed in separate folders, as installing them in the same folder can cause 
+>Also, ensure that they are installed in separate folders, as installing them in the same folder can cause 
 >conflicts.
 
 ## ColorizingDMD
