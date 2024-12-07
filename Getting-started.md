@@ -64,7 +64,7 @@ Visual Pinball
 
 ![image](https://github.com/user-attachments/assets/abce13c3-99ea-41c8-88df-a781663eafe9)
 
->5. Now open up a table of choice, whenever it has booted press `F1` on your keyboard. 
+>5. Now open up a table of choice, whenever it has booted press `F1` on your keyboard. The following window should pop up:
 
 ![image](https://github.com/user-attachments/assets/633f2465-ede4-4bb7-b540-eaf1d29c9055)
 
