@@ -68,4 +68,4 @@ Visual Pinball
 
 ![image](https://github.com/user-attachments/assets/633f2465-ede4-4bb7-b540-eaf1d29c9055)
 
->6. In this settings window, make sure the `Show DMD/Display window` box is ticked. 
+>6. In this settings window, make sure the `Show DMD/Display window` box is ticked. This will start writing the DMD data to your `dmddump` folder.
