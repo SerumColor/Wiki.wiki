@@ -72,3 +72,5 @@ Visual Pinball
 The software will now start writing the DMD data to your `dmddump` folder.
 
 _You are now done configuring frame dumps._
+
+## Importing frame dumps
