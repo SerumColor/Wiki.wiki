@@ -90,5 +90,5 @@ With the frames successfully dumped, the next step is to import them into the ed
 
 >5. The options in this window are mostly self-explanatory. The top option is commonly used for Bally/Williams games to filter out "transition" frames, which typically last between 10-25ms. However, there's a risk that a non-transition frame might be mistakenly removed. For the initial dump, simply click the OK button.
 
-_You have now successfully imported your first frame dump._
+_You have now successfully imported your first frame dump. Don't forget to click the save button!_
 
