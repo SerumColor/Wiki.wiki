@@ -58,3 +58,8 @@ Assuming you are set with a complete `Visual Pinball` installation and `VPinMAME
       ├── cfg
       ├── dmddump
 
+altcolor
+├── cp_16
+│   ├── ChampionPub.cRZ
+│   ├── pin2dmd.pal
+│   └── pin2dmd.vni
