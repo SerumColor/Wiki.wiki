@@ -43,23 +43,18 @@ This is a common misconception among beginners: you cannot simply import all the
 # Dumping frames
 Assuming you are set with a complete `Visual Pinball` installation and `VPinMAME`, some additional configuration is required to generate the frame dumps. Here are the steps required to be able to do so: 
 >1. Head over to your `Visual Pinball` folder and navigate to `VPinMAME`.
-
-``Visual Pinball`
+```
+`Visual Pinball`
   ├─`VPinMAME`
       ├── artwork
       ├── cfg
-      ├── ...`
-
+      ├── ...
+```
 >2. Now add a folder named `dmddump` in your `VPinMAME` directory.
-
-``Visual Pinball`
+```
+`Visual Pinball`
   ├─`VPinMAME`
       ├── artwork
       ├── cfg
-      ├── dmddump`
-
-altcolor
-├── cp_16
-│   ├── ChampionPub.cRZ
-│   ├── pin2dmd.pal
-│   └── pin2dmd.vni
+      ├── dmddump
+```
