@@ -84,9 +84,11 @@ With the frames successfully dumped, the next step is to import them into the ed
 ![image](https://github.com/user-attachments/assets/68d55bc1-6841-48c2-8fa6-b9f7f77864f8)
 
 >3. Having clicked on the button, navigate to your `VPinMAME` folder and then go to `dmddump`. 
->4. Whilst in the `dmddump` folder, double click on a `.txt` of choice. A new window will open:
+>4. Whilst in the `dmddump` folder, double click on a `.txt` file of choice. A new window will open:
 
 ![image](https://github.com/user-attachments/assets/b8f8cbe9-a9b7-40c5-8798-0a0c23d2f4b5)
 
->5. The options in this window are mostly self-explanatory. The top option is commonly used for Bally/Williams games to filter out "transition" frames, which typically last between 10-25ms. However, there's a risk that a non-transition frame might be mistakenly removed, so use this option with caution.
+>5. The options in this window are mostly self-explanatory. The top option is commonly used for Bally/Williams games to filter out "transition" frames, which typically last between 10-25ms. However, there's a risk that a non-transition frame might be mistakenly removed. For the initial dump, simply click the OK button.
+
+_You have now successfully imported your first frame dump._
 
