@@ -68,5 +68,7 @@ Visual Pinball
 
 ![image](https://github.com/user-attachments/assets/4739c911-e546-4dd9-8371-d684d8de153f)
 
->6. In this settings window, make sure the `Show DMD/Display window` box is ticked. Click the `OK` button to save. 
+>6. In this settings window, make sure the `Show DMD/Display window` box is ticked. After, click the `OK` button to save. 
 The software will now start writing the DMD data to your `dmddump` folder.
+
+_You are now done configuring frame dumps._
