@@ -10,7 +10,7 @@ Each editor serves a distinct purpose: `ColorizingDMD` focuses on the creative a
 Next, you will need to dump frames by playing the game through `VPinMAME`. 
 This is a common misconception among beginners: you cannot simply import all the frames at once and start colorizing. Instead, **you must dump the frames manually** by playing the game.
 
-# The install
+# Installing the software
 > [!IMPORTANT]  
 >`ColorizingDMD` and `SortingCDump` are only compatible with Windows and must be installed on this operating system.
 >Also, Ensure that they are installed in separate folders, as installing them in the same folder can cause 
