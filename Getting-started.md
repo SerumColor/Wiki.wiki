@@ -74,3 +74,19 @@ The software will now start writing the DMD data to your `dmddump` folder.
 _You are now done configuring frame dumps._
 
 ## Importing frame dumps
+With the frames successfully dumped, the next step is to import them into the editor. For this, we’ll use `SortingCDump`.
+>1. Open up `SortingCDump.exe`. You should now see these buttons:
+ 
+![image](https://github.com/user-attachments/assets/e94da457-4187-4343-811b-195eada30922)
+
+>2. Since this will be the first import, use the second button in the `Open/New` tab. 
+
+![image](https://github.com/user-attachments/assets/68d55bc1-6841-48c2-8fa6-b9f7f77864f8)
+
+>3. Having clicked on the button, navigate to your `VPinMAME` folder and then go to `dmddump`. 
+>4. Whilst in the `dmddump` folder, double click on a `.txt` of choice. A new window will open:
+
+![image](https://github.com/user-attachments/assets/b8f8cbe9-a9b7-40c5-8798-0a0c23d2f4b5)
+
+>5. The options in this window are mostly self-explanatory. The top option is commonly used for Bally/Williams games to filter out "transition" frames, which typically last between 10-25ms. However, there's a risk that a non-transition frame might be mistakenly removed, so use this option with caution.
+
