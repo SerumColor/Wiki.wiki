@@ -15,7 +15,7 @@ Subsequently, Markus "mk47" Kalkbrenner took over the ZeDMD project. Since then,
 
 - Highly advanced editor with many tools
 - Support for multiple/extra resolutions 
-- RGB565 support bringing an impressive 65,536 colors per frame
+- RGB565 bringing an impressive 65,536 colors per frame
 - Backgrounds, Sprites, Dynamic Shadows, Video/Image importing, Color Rotations and more
 
 ## Want to contribute?
