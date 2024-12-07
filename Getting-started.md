@@ -41,13 +41,20 @@ This is a common misconception among beginners: you cannot simply import all the
 *You are now done installing `SortingCDump`*
 
 # Dumping frames
-Assuming you are set with a complete `Visual Pinball` installation and `VPinMAME`, some additional configuration is required to generate the .txt files containing frame dumps. Here are the steps required to be able to do so: 
->1. Head over to your `Visual Pinball` folder and navigate to `VPinMAME`
+Assuming you are set with a complete `Visual Pinball` installation and `VPinMAME`, some additional configuration is required to generate the frame dumps. Here are the steps required to be able to do so: 
+>1. Head over to your `Visual Pinball` folder and navigate to `VPinMAME`.
 
 `Visual Pinball`
-├── `VPinMAME`
-    ├── artwork
-    ├── cfg
-    ├── ...
+  ├─`VPinMAME`
+      ├── artwork
+      ├── cfg
+      ├── ...
 
+>2. Now add a folder named `dmddump` in your `VPinMAME` directory.
+
+`Visual Pinball`
+  ├─`VPinMAME`
+      ├── artwork
+      ├── cfg
+      ├── dmddump
 
