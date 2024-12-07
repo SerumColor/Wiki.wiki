@@ -47,12 +47,12 @@ Assuming you are set with a complete `Visual Pinball` and `VPinMAME` installatio
 >1. Head over to your `Visual Pinball` folder and navigate to `VPinMAME`.
 ```
 Visual Pinball
-  ├─VPinMAME
+  ├─ VPinMAME
       ├── ...
 ```
 >2. Now add a folder named `dmddump` in your `VPinMAME` directory.
 ```
 Visual Pinball
-  ├─VPinMAME
+  ├─ VPinMAME
       ├── dmddump
 ```
