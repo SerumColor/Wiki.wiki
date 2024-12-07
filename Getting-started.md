@@ -42,6 +42,7 @@ This is a common misconception among beginners: you cannot simply import all the
 
 # Dumping frames
 Assuming you are set with a complete `Visual Pinball` and `VPinMAME` installation, some additional configuration is required to generate the frame dumps. Here are the steps required to be able to do so:
+
 _Don't have a Visual Pinball installed nor VPinMAME? Then it is recommended to follow the [Baller Installer ](https://www.nailbuster.com/wikipinup/doku.php?id=baller_installer) tutorial._ 
 >1. Head over to your `Visual Pinball` folder and navigate to `VPinMAME`.
 ```
