@@ -50,7 +50,7 @@ Visual Pinball
   ├─ VPinMAME
       ├── ...
 ```
->2. Now add a folder named `dmddump` in your `VPinMAME` directory.
+>2. Now add a folder named `dmddump` to your `VPinMAME` directory.
 ```
 Visual Pinball
   ├─ VPinMAME
