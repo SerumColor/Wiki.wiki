@@ -1,18 +1,18 @@
 ![image](https://github.com/user-attachments/assets/fb991648-eee8-4a1d-bbc4-07abb8389fe7)
 # Introduction
-To begin colorizing a ROM you will need two tools: `ColorizingDMD` and `SortingCDump`.
+To begin colorizing a ROM you will need `ColorizingDMD` and `SortingCDump`.
 
 * **ColorizingDMD** is the main editor used for colorizing, editing frames, and generating the final colorization file (.cRZ).
 * **SortingCDump** is designed for organizing frames and grouping sections of the ROM together.
 
-Each tool serves a distinct purpose: `ColorizingDMD` focuses on the creative aspect, while `SortingCDump` helps maintain structure and organization.
+Each editor serves a distinct purpose: `ColorizingDMD` focuses on the creative aspect, while `SortingCDump` helps maintain structure and organization.
 
 Next, you will need to dump frames by playing the game through `VPinMAME`. 
 This is a common misconception among beginners: you cannot simply import all the frames at once and start colorizing. Instead, **you must dump the frames manually** by playing the game.
 
 # The install
 > [!IMPORTANT]  
->The `ColorizingDMD` editor and `SortingCDump` tool are only compatible with Windows and must be installed on this operating system.
+>`ColorizingDMD` and `SortingCDump` are only compatible with Windows and must be installed on this operating system.
 >Also, Ensure that they are installed in separate folders, as installing them in the same folder can cause 
 >conflicts.
 
