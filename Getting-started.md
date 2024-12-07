@@ -56,8 +56,10 @@ Visual Pinball
   ├─ VPinMAME
       ├── dmddump
 ```
->3. Having created the `dmddump` folder, now open up VPX and go to `Preferences` -> `Video/Graphic Options`
+>3. Next, open up VPX and go to `Preferences` -> `Video/Graphic Options`
 
 ![image](https://github.com/user-attachments/assets/9d3ac708-96fc-4c2c-bf40-76c9e193eebe)
 
->4. 
+>4. Whilst in the settings menu, double check that you have `Window` ticked. 
+
+![image](https://github.com/user-attachments/assets/abce13c3-99ea-41c8-88df-a781663eafe9)
