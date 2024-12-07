@@ -66,6 +66,7 @@ Visual Pinball
 
 >5. Now open up a table of choice, whenever it has booted press `F1` on your keyboard. The following window should pop up:
 
-![image](https://github.com/user-attachments/assets/633f2465-ede4-4bb7-b540-eaf1d29c9055)
+![image](https://github.com/user-attachments/assets/4739c911-e546-4dd9-8371-d684d8de153f)
 
->6. In this settings window, make sure the `Show DMD/Display window` box is ticked. This will start writing the DMD data to your `dmddump` folder.
+>6. In this settings window, make sure the `Show DMD/Display window` box is ticked. Click the `OK` button to save. 
+The software will now start writing the DMD data to your `dmddump` folder.
