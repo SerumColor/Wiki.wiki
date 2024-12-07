@@ -46,13 +46,13 @@ _If you don’t have Visual Pinball or VPinMAME installed, it’s recommended to
 Assuming you are set with a complete `Visual Pinball` and `VPinMAME` installation, some additional configuration is required to generate the frame dumps. Here are the steps required to be able to do so:
 >1. Head over to your `Visual Pinball` folder and navigate to `VPinMAME`.
 ```
-`Visual Pinball`
-  ├─`VPinMAME`
+Visual Pinball
+  ├─VPinMAME
       ├── ...
 ```
 >2. Now add a folder named `dmddump` in your `VPinMAME` directory.
 ```
-`Visual Pinball`
-  ├─`VPinMAME`
+Visual Pinball
+  ├─VPinMAME
       ├── dmddump
 ```
