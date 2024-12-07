@@ -60,8 +60,8 @@ Visual Pinball
 
 ![image](https://github.com/user-attachments/assets/9d3ac708-96fc-4c2c-bf40-76c9e193eebe)
 
->4. Whilst in the settings menu, double check that you have `Window` ticked. 
+>4. Whilst in the settings menu, double check that you have `Window` ticked. After that click `Save Changes`.
 
 ![image](https://github.com/user-attachments/assets/abce13c3-99ea-41c8-88df-a781663eafe9)
 
->5. Open up a table of choice and whenever it has booted press `F1`. 
+>5. Now open up a table of choice, whenever it has booted press `F1` on your keyboard. 
