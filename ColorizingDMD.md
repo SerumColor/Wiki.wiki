@@ -10,3 +10,5 @@ To start, the editor is divided into four main windows (or five, if you include 
 * **Background Editor**
 
 The Main Editor is where you’ll spend most of your time, as it contains many features that carry over to the other editors. So, we’ll begin there.
+
+![hippo](https://media3.giphy.com/media/aUovxH8Vf9qDu/giphy.gif)
