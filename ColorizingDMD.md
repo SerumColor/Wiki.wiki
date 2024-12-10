@@ -5,10 +5,10 @@ After installing the `ColorizingDMD` editor, let’s dive into its various compo
 To start, the editor is divided into four main windows (or five, if you include the debugging command line). These windows allow you to perform a wide range of tasks related to your colorization. They include:
 
 * **Main Editor**
+  * **Comparison mode**
+  * **Colorization mode**
 * **Sprite Editor**
 * **Image/Video Editor**
 * **Background Editor**
 
 The Main Editor is where you’ll spend most of your time, as it contains many features that carry over to the other editors. So, we’ll begin there.
-
-![hippo](https://media3.giphy.com/media/aUovxH8Vf9qDu/giphy.gif)
