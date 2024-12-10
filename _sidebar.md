@@ -15,7 +15,7 @@ ColorizingDMD
 * [Introduction](ColorizingDMD)
 * [Main editor](ColorizingDMD/#Main-editor)
   * [Comparison mode](Comparison-mode)
-    * [Overview of the tools](Comparison-mode/#Overview)
+    * [Overview of the tools](Comparison-mode/#Overview-of-the-tools)
     * [](Comparison-mode)
     * [](Comparison-mode)
     * [](Comparison-mode)
