@@ -2,7 +2,7 @@
 # Introduction
 After installing the `ColorizingDMD` editor, let’s dive into its various components. Be prepared—this isn’t something you’ll master in just a week or two. That’s precisely why this Wiki exists: to provide insights into each feature of the editor.
 
-The editor is divided into five main windows (or six, if you include the debugging command line). These windows provide a wide range of tools for your colorization tasks. They include:
+The editor is divided into four main windows (or five, if you include the debugging command line). These windows provide a wide range of tools for your colorization tasks. They include:
 
 * **Main Editor**
   * **Comparison mode**
