@@ -1,7 +1,7 @@
 ![image](https://github.com/user-attachments/assets/fb991648-eee8-4a1d-bbc4-07abb8389fe7)
 ## Comparison mode
 > [!IMPORTANT]  
->When you launch `ColorizingDMD.exe`, the Main Editor is the first window to open—and for a good reason. After learning how to import your colorization, the next crucial step is filtering the frames. This ensures you don’t waste time colorizing frames only to realize later that they weren’t necessary or correctly processed.
+>When you launch `ColorizingDMD.exe`, the Main Editor is the first window to open—and for a good reason. After learning how to import your colorization, the next crucial step is filtering the frames. This ensures you don’t waste time colorizing frames only to realize later that they weren’t necessary or duplicates.
 
 Comparison Mode, a key feature of the Main Editor, is designed to help ensure your frames display correctly. It addresses common issues encountered by beginners, such as:
 
