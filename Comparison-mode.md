@@ -11,3 +11,5 @@ Comparison Mode, a key feature of the Main Editor, is designed to help ensure yo
 Mastering comparison masks is a vital skill for any colorization project. However, it’s not something you’ll grasp in just a few days. It requires hands-on experimentation and practice to fully understand how Serum detects and processes your frames.
 
 So, take your time, explore the tools, and embrace the process. It’s time to become the Mask Master of your project! Continue below to dive into the details.
+
+### Overview of the tools
