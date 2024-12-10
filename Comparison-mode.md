@@ -13,5 +13,5 @@ Mastering comparison masks is a vital skill for any colorization project. Howeve
 So, take your time, explore the tools, and embrace the process. It’s time to become the Mask Master of your project! Continue below to dive into the details.
 
 ### Overview of the tools
->An overview of the topics that will be touched. These will be visible in the sidebar. 
+>Down below an overview of the topics that will be touched, which should be visible in the sidebar.
 ![image](https://github.com/user-attachments/assets/c00a954d-7202-4a73-8e1f-2273e5960f8c)
