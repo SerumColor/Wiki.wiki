@@ -17,7 +17,7 @@ So, take your time, explore the tools, and embrace the process. It’s time to b
 ![image](https://github.com/user-attachments/assets/c00a954d-7202-4a73-8e1f-2273e5960f8c)
 
 ### Basic buttons
-These buttons will be present during Comparison and Colorization mode. Therefore they are the `Basic buttons`.
+These buttons will be present during `Comparison` and `Colorization` mode. Therefore they are the `Basic buttons`.
 > ![image](https://github.com/user-attachments/assets/96339575-79ff-4f0f-9d1f-e28a9abe3244)
 
 ***
@@ -44,9 +44,9 @@ These buttons will be present during Comparison and Colorization mode. Therefore
 #### Undo/redo button
 >![image](https://github.com/user-attachments/assets/af5abbfc-15fc-40f8-b6b1-92a07d6f9a5d)
 
-The `Single Selection` text refers to only a single frame being selected. This will change to `Multi-Selection` whenever multiple frames are selected.
+The arrow to the `left will undo` a change and the arrow to the `right will redo` a change. 
 
-Besides that the arrow to the left will undo a change and the arrow to the right will redo a change. 
+The `Single Selection` text refers to only a single frame being selected. This will change to `Multi-Selection` whenever multiple frames are selected. 
 
 ***
 
