@@ -48,4 +48,8 @@ The `Single Selection` text refers to only a single frame being selected. This w
 
 Besides that the arrow to the left will undo a change and the arrow to the right will redo a change. 
 
+***
+
+### Mask drawing tools
+
 
