@@ -15,3 +15,35 @@ So, take your time, explore the tools, and embrace the process. It’s time to b
 ### Overview of the tools
 >Down below an overview of the topics that will be touched, which should be visible in the sidebar.
 ![image](https://github.com/user-attachments/assets/c00a954d-7202-4a73-8e1f-2273e5960f8c)
+
+### Basic buttons
+These buttons will be present during Comparison and Colorization mode.
+> ![image](https://github.com/user-attachments/assets/96339575-79ff-4f0f-9d1f-e28a9abe3244)
+
+***
+
+#### Switch between light and dark mode
+> ![image](https://github.com/user-attachments/assets/6010dc87-00a0-491d-ac8e-5939a3d1518a)
+
+***
+
+#### Switch between Comparison mode and Colorization mode
+> ![image](https://github.com/user-attachments/assets/301e1bcf-3994-4358-9932-2dc85bb60a57)
+
+***
+#### Open a seperate .txt dump/add a .txt dump to current project or dump
+>![image](https://github.com/user-attachments/assets/12d1d61f-329e-4405-9bc6-e1560f2f0402)
+
+***
+
+#### Open an existing project/save current project
+> ![image](https://github.com/user-attachments/assets/5276125d-4ef3-4f8d-ba82-8a545edd4c11)
+
+***
+  
+#### Undo/redo button
+> ![image](https://github.com/user-attachments/assets/af5abbfc-15fc-40f8-b6b1-92a07d6f9a5d)
+
+The single selection text refers to currently only a single frame being selected.
+
+
