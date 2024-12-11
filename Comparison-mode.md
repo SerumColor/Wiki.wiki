@@ -42,8 +42,8 @@ These buttons will be present during Comparison and Colorization mode.
 ***
   
 #### Undo/redo button
-> ![image](https://github.com/user-attachments/assets/af5abbfc-15fc-40f8-b6b1-92a07d6f9a5d)
+>![image](https://github.com/user-attachments/assets/af5abbfc-15fc-40f8-b6b1-92a07d6f9a5d)
 
-The single selection text refers to only a single frame being selected.
+The `Single Selection` text refers to only a single frame being selected. This will change to `Multi-Selection` whenever multiple frames are selected.
 
 
