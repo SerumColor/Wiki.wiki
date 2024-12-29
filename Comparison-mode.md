@@ -17,9 +17,9 @@ So, take your time, explore the tools, and embrace the process. It’s time to b
 ![image](https://github.com/user-attachments/assets/c00a954d-7202-4a73-8e1f-2273e5960f8c)
 
 ### Basic buttons
-These buttons will be present during `Comparison` and `Colorization` mode. Therefore they are the `Basic buttons`.
 > ![image](https://github.com/user-attachments/assets/96339575-79ff-4f0f-9d1f-e28a9abe3244)
 
+These buttons will be present during `Comparison` and `Colorization` mode. Therefore they are the `Basic buttons`.
 ***
 
 #### Switch between light and dark mode
@@ -51,5 +51,14 @@ The `Single Selection` text refers to only a single frame being selected. This w
 ***
 
 ### Mask drawing tools
+These buttons can be used to draw a mask. See the GIF below for a showcase of what is possible.
+>![image](https://github.com/user-attachments/assets/769f5114-b706-4d1f-adde-44e5c483d27f)
+
+Visible in the GIF below, a `Left Click` will add a purple dot to the canvas and `Shift + Left Click` will remove a purple dot from the canvas.
+![2024-12-2913-58-18-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/dcc319c1-83d8-4dcc-9c74-69feda0810f4)
+
+
+
+
 
 
