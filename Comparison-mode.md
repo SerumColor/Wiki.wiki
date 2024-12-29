@@ -57,4 +57,4 @@ These buttons can be used to draw a mask. See the GIF below for a showcase of wh
 Visible in the GIF below, a `Left Click` will add a purple dot to the canvas and `Shift + Left Click` will remove a purple dot from the canvas.
 ![2024-12-2913-58-18-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/dcc319c1-83d8-4dcc-9c74-69feda0810f4)
 
-#### Mask creation/selection
+### Mask creation/selection
