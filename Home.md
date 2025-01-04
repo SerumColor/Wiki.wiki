@@ -23,5 +23,5 @@ This GIF is a perfect example of what can be achieved with Serum.
 
 ## Where do I start?
 Simply navigate the sidebar:
-* On PC: Scroll up and look to your right.
-* On mobile: Scroll down.
+* On PC: Scroll up and look to your right
+* On mobile: Scroll down
