@@ -13,7 +13,7 @@ Getting started
 
 Tutorials
 ---
-* [Sprites by Kraken](Sprite-tutorial)
+* [Sprites by Kraken](Sprite-tutorial-by-expert-Serumizer-Kraken)
 
 ColorizingDMD
 ---
