@@ -31,3 +31,5 @@ The main editor features a consistent set of buttons shared between `Comparison`
 The arrow to the `left will undo` a change and the arrow to the `right will redo` a change. 
 
 The `Single Selection` text refers to only a single frame being selected. This will change to `Multi-Selection` whenever multiple frames are selected. 
+
+_Use the sidebar to navigate further_
