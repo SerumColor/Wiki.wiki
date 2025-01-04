@@ -12,3 +12,5 @@ The editor is divided into four main windows (or five, if you include the debugg
 * **Background Editor**
 
 The Main Editor is where you’ll spend most of your time. It encompasses both the Colorization Mode and Comparison Mode, which are essential for managing and refining your colorization projects. Let’s start by diving into the Main Editor.
+
+Use the sidebar to navigate further.
