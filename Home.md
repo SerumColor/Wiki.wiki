@@ -18,6 +18,8 @@ Subsequently, Markus "mk47" Kalkbrenner took over the ZeDMD project. Since then,
 - RGB565 bringing an impressive 65,536 colors per frame
 - Backgrounds, Sprites, Dynamic Shadows, Video/Image importing, Color Rotations and more
 
+![tester](https://github.com/user-attachments/assets/f9bd0028-d8fa-4b50-9ac8-2a123f9bd4da)
+
 ## Want to contribute?
 Simply create a page and submit! We are accepting anything that could be a valuable addition to the Wiki. 
 
