@@ -1,7 +1,9 @@
-### Basic buttons
+![image](https://github.com/user-attachments/assets/fb991648-eee8-4a1d-bbc4-07abb8389fe7)
+
+The main editor features a consistent set of buttons shared between `Comparison` and `Colorization` mode. Their functions are outlined below.
+## Basic buttons
 > ![image](https://github.com/user-attachments/assets/96339575-79ff-4f0f-9d1f-e28a9abe3244)
 
-These buttons will be present during `Comparison` and `Colorization` mode. Therefore they are the `Basic buttons`.
 ***
 
 #### Switch between light and dark mode
