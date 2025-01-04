@@ -14,7 +14,7 @@ ColorizingDMD
 ---
 * [Introduction](ColorizingDMD)
 * [Main editor](ColorizingDMD/#Main-editor)
-  * [Basic buttons]ColorizingDMD/#Basic-buttons)
+  * [Basic buttons](ColorizingDMD/#Basic-buttons)
   * [Comparison mode](Comparison-mode)
     * [Overview of the tools](Comparison-mode/#Overview-of-the-tools)
     * [Mask drawing tools](Comparison-mode/#Mask-drawing-tools)
