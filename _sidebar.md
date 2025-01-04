@@ -4,11 +4,16 @@
 Getting started
 ---
 * [Introduction](Getting-started)
+* [Glossary](Glossary)
 * [Installing the software](Getting-started/#Installing-the-software)
   * [ColorizingDMD](Getting-started/#ColorizingDMD)
   * [SortingCDump](Getting-started/#SortingCDump)
 * [Dumping frames](Getting-started/#dumping-frames)
   * [Importing frame dumps](Getting-started/#Importing-frame-dumps)
+
+Tutorials
+---
+* [Sprites by Kraken](Sprite-tutorial)
 
 ColorizingDMD
 ---
