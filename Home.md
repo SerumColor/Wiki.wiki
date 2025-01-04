@@ -17,9 +17,13 @@ Subsequently, Markus "mk47" Kalkbrenner took over the ZeDMD project. Since then,
 - Support for multiple/extra resolutions 
 - RGB565 bringing an impressive 65,536 colors per frame
 - Backgrounds, Sprites, Dynamic Shadows, Video/Image importing, Color Rotations and more
+
+The GIF seen below is a prime example of something that is only made possible with Serum.
 >![Tron](https://github.com/user-attachments/assets/da2122af-e9c8-4a15-a1c7-f43eb2314c61)
 
+## Where do I start?
+Simply navigate the sidebar. 
 
-## Want to contribute?
-Simply create a page and submit! We are accepting anything that could be a valuable addition to the Wiki. 
+Are you on PC? Scroll up and look to your right.
+Are you on mobile? Scroll down. 
 
