@@ -14,9 +14,9 @@ ColorizingDMD
 ---
 * [Introduction](ColorizingDMD)
 * [Main editor](ColorizingDMD/#Main-editor)
+  * [Basic buttons]ColorizingDMD/#Basic-buttons)
   * [Comparison mode](Comparison-mode)
     * [Overview of the tools](Comparison-mode/#Overview-of-the-tools)
-    * [Basic buttons](Comparison-mode/#Basic-buttons)
     * [Mask drawing tools](Comparison-mode/#Mask-drawing-tools)
     * [Mask creation/selection](Comparison-mode/#Mask-creation/selection)
     * [Invert current selection](Comparison-mode/#Invert-current-selection)
