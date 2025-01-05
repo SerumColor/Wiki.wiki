@@ -18,7 +18,7 @@ Subsequently, Markus "mk47" Kalkbrenner took over the ZeDMD project. Since then,
 - RGB565 bringing an impressive 65,536 colors per frame
 - Backgrounds, Sprites, Dynamic Shadows, Video/Image importing, Color Rotations and more
 
-This GIF is a perfect example of what can be achieved with Serum.
+The GIF below is a perfect example of what Serum can do.
 >![Tron](https://github.com/user-attachments/assets/da2122af-e9c8-4a15-a1c7-f43eb2314c61)
 
 ## Where do I start?
