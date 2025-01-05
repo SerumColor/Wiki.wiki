@@ -74,7 +74,7 @@ _You can define up to four detection zones per sprite.  This is useful for sprit
 
 _Only one detection zone is sufficient for sprites that are always visible, but multiple is useful when you can have multiple layers of sprites, so one sprite can partially hide the second sprite._
 
-_Finally, click the button below to add the currently viewed sprite to a single frame or multiple selected frames. If multiple frames are selected, the sprite will be applied to all of them._
+_Finally, click the button below to add the currently selected sprite to a single frame or multiple selected frames. If multiple frames are selected, the sprite will be applied to all of them._
 
 >![image](https://github.com/user-attachments/assets/34784618-2827-4f6c-b7e6-d01ef5d94bda)
 
