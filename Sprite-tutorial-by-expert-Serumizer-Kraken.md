@@ -64,7 +64,21 @@ _So, repeat this process for all the numbers and words that can appear in front 
 
 >![image](https://github.com/user-attachments/assets/49520876-9180-492d-9f13-2e3a3f29a77e)
 
-_Start with that, and then I will explain how to detect these sprites._
+_Next, define the detection zones on each sprite by drawing a box on a region of the sprite that will uniquely identify that specific sprite.  You are looking for a series of pixels that will only exist in that sprite and nowhere else, otherwise your sprite may appear when/where you don't expect it. Drawing the detection zone is done by holding `Right click + drag`_
+
+>![image](https://github.com/user-attachments/assets/55b43766-bfa8-4a48-847b-3e48237368ee)
+
+_You can define up to four detection zones per sprite.  This is useful for sprites that fly across the screen and part of the sprite is off screen, so you could have a detection zone on the left edge of the sprite for when it first appears on the right side of the screen, and a second detection zone on the right edge of the sprite for when it has partially scrolled off the left side of the screen.  You use the drop-box here to define the four detection zones._
+
+>![image](https://github.com/user-attachments/assets/3d0a4691-3adf-45be-94a4-1e76326693e4)
+
+_Only one detection zone is sufficient for sprites that are always visible, but multiple is useful when you can have multiple layers of sprites, so one sprite can partially hide the second sprite._
+
+_Finally, click the button below to add the currently viewed sprite to a single frame or multiple selected frames. If multiple frames are selected, the sprite will be applied to all of them._
+
+>![image](https://github.com/user-attachments/assets/34784618-2827-4f6c-b7e6-d01ef5d94bda)
+
+Keep in mind that each frame can hold a maximum of 32 sprites. While it's rare to reach this limit, doing so may indicate the need for a more efficient approach or cost reduction. Excessive sprites can degrade performance, potentially causing lag in real pin colorizations—so consider the impact on your real pin friends!
 
 
 
