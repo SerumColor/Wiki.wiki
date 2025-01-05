@@ -78,20 +78,4 @@ _Finally, click the button below to add the currently selected sprite to a singl
 
 >![image](https://github.com/user-attachments/assets/34784618-2827-4f6c-b7e6-d01ef5d94bda)
 
-Keep in mind that each frame can hold a maximum of 32 sprites. While it's rare to reach this limit, doing so may indicate the need for a more efficient approach or cost reduction. Excessive sprites can degrade performance, potentially causing lag in real pin colorizations—so consider the impact on your real pin friends!
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Keep in mind that each frame can hold a maximum of 32 sprites. While it's rare to reach this limit, doing so may indicate the need for a more efficient approach. Excessive sprites can degrade performance, potentially causing lag in real pin colorizations—so consider the impact on your real pin friends!
