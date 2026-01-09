@@ -64,7 +64,7 @@ _So, repeat this process for all the numbers and words that can appear in front 
 
 >![image](https://github.com/user-attachments/assets/49520876-9180-492d-9f13-2e3a3f29a77e)
 
-_Next, define the detection zones on each sprite by drawing a box on a region of the sprite that will uniquely identify that specific sprite.  You are looking for a series of pixels that will only exist in that sprite and nowhere else, otherwise your sprite may appear when/where you don't expect it. Drawing the detection zone is done by holding `Right click + drag`_
+_Next, define the detection zones on each sprite by drawing a box on a region of the sprite that will uniquely identify that specific sprite.  You are looking for a series of pixels that will only exist in that sprite and nowhere else, otherwise your sprite may appear when/where you don't expect it. Drawing the detection zone is done by holding `CTRL + left click + drag`_
 
 >![image](https://github.com/user-attachments/assets/55b43766-bfa8-4a48-847b-3e48237368ee)
 
